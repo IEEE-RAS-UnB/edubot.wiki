@@ -8,12 +8,12 @@ Exemplos diversos feito usando o Sparki.
 5 - Pegador de objetos.<br>
 6 - Seguidor de linha.<br>
 7 - Seguidor de luz.<br>
-7 - Semáforo.<br>
+8 - Semáforo.<br>
 
 
 ### [7 - Seguidor de luz](https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Seguidor_de_Luz/Seguidor_de_Luz.ino)
 
-### [https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino](Desvia obstáculo)
+### [8 - Desvia obstáculo](https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino)
 
 ###
 
