@@ -13,16 +13,11 @@ Exemplos diversos feitos usando o Sparki.
 
 ***
 
-<h3> [Desvia obstáculo](https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino) </h3>
+<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino">Desvia obstáculo</a></h3>
 
 <h3> [Equilibrista](https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino) </h3>
 
 <h3> [Foge da luz](https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino) </h3>
-
-<h3> [Desvia obstáculo](https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino) </h3>
-
-<h3> [Desvia obstáculo](https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino) </h3>
-
 
 <h3> [Seguidor de luz](https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Seguidor_de_Luz/Seguidor_de_Luz.ino) </h3>
 
