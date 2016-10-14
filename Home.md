@@ -15,21 +15,21 @@ Exemplos diversos feitos usando o Sparki.
 
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino">Desvia obstaculo</a></h3>
 
-<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino">Equilibrista</a></h3>
+<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Equilibrista/Equilibrista.ino">Equilibrista</a></h3>
 
-<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino">Evita queda</a></h3>
+<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Nao_cair_demo/Nao_cair_demo.ino">Evita queda</a></h3>
 
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Seguidor_de_Luz/Seguidor_de_Luz.ino">Fotofilico</a></h3>
 
-<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino">Fotofobico</a></h3>
+<h3> <a href="#">Fotofobico</a></h3>
 
 Robô que foge da luz. Demonstração de um comportamento puramente reativo. Para cada leitura do sensor o robô desencadia uma ação direta.
 
-<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino">Pegador de objetos</a></h3>
+<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/object_retrieval/object_retrieval.ino">Pegador de objetos</a></h3>
 
-<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino">Seguidor de linha</a></h3>
+<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/segue_linha_sparki/segue_linha_sparki.ino">Seguidor de linha</a></h3>
 
-<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino">Semaforo</a></h3>
+<h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Semaforo/semaforo.ino">Semaforo</a></h3>
 
 
 #### Referências
