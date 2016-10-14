@@ -1,7 +1,7 @@
 # Projetos
 Exemplos diversos feito usando o Sparki.
 
-1 - Desvia de obstáculo.<br>
+1. <a href="#desvia">Desvia de obstáculo.</a>
 2 - Equilibrista.<br>
 3 - Foge da luz.<br>
 4 - Não cair.<br>
