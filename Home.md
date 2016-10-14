@@ -1,14 +1,14 @@
 # Projetos
 Exemplos diversos feito usando o Sparki.
 
-1 - Desvia de obstáculo.
-2 - Equilibrista
-3 - Foge da luz
-4 - Não cair
-5 - Pegador de objetos
-6 - Seguidor de linha
-7 - Seguidor de luz
-7 - Semáforo
+1 - Desvia de obstáculo.<br>
+2 - Equilibrista.<br>
+3 - Foge da luz.<br>
+4 - Não cair.<br>
+5 - Pegador de objetos.<br>
+6 - Seguidor de linha.<br>
+7 - Seguidor de luz.<br>
+7 - Semáforo.<br>
 
 
 ### [Seguidor de luz](https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Seguidor_de_Luz/Seguidor_de_Luz.ino)
