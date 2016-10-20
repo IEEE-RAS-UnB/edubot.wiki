@@ -20,10 +20,11 @@ Exemplos diversos feitos usando o Sparki.
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Nao_cair_demo/Nao_cair_demo.ino">Evita queda</a></h3>
 
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Seguidor_de_Luz/Seguidor_de_Luz.ino">Fotofilico</a></h3>
+Robô que segue a luz. Demonstração de um comportamento puramente reativo. O valor de leitura do sensor de luz é associado diretamente com a velocidade das rodas. Quanto mais luminosidade mais ele gira para frente cada roda e acompanha com o ultrassom a direção da luz.
 
 <h3> <a href="#">Fotofobico</a></h3>
 
-Robô que foge da luz. Demonstração de um comportamento puramente reativo. Para cada leitura do sensor o robô desencadia uma ação direta.
+Robô que foge da luz. Demonstração de um comportamento puramente reativo. O valor de leitura do sensor de luz é associado diretamente com a velocidade das rodas. Quanto mais luminosidade mais ele gira para trás cada roda e vira o ultrassom na direção contrária a da luz.
 
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/object_retrieval/object_retrieval.ino">Pegador de objetos</a></h3>
 
