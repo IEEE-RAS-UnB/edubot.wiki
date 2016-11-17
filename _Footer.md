@@ -1,1 +1,0 @@
-Equipe projeto Edubot
