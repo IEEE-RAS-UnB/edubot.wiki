@@ -4,8 +4,8 @@ Exemplos diversos feitos usando o Sparki.
 1. <a href="#desvia">Desvia obstáculo.</a>
 2. <a href="#equilibrista">Equilibrista.</a>
 3. <a href="#foge">Evita queda.</a>
-3. <a href="#foge">Fotofílico.</a>
-3. <a href="#foge">Fotofóbico.</a>
+3. <a href="#-fotofilico">Fotofílico.</a>
+3. <a href="#-fotofobico">Fotofóbico.</a>
 5. <a href="#pegador">Pegador de objetos.</a>
 6. <a href="#seguidor">Seguidor de linha.</a>
 8. <a href="#semaforo">Semáforo.</a>
