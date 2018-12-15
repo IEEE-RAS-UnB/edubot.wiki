@@ -1,6 +1,12 @@
 # RAS: Quem Somos
 
-O que fazemos? Qual o nosso objetivo?
+O que fazemos? Qual o nosso objetivo? Quais nossos projetos?
+
+---
+
+# Edubot
+
+A EDUBOT é um projeto do Capítulo Estudantil RAS UnB que leva aulas de robótica gratuitas para alunos do Ensino Médio de escolas públicas. Existem dois centros de atuação o Plano Piloto e o GAMA. O projeto utiliza o Kit Sparki, da empresa Arcbotics.
 
 ### Códigos (Edubot)
 Exemplos diversos feitos usando o Sparki.
