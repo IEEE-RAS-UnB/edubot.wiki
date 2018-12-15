@@ -1,39 +1,50 @@
 ### Códigos utilizados como referências para as aulas.
-Exemplos diversos feitos usando o Sparki.
+Exemplos feitos utilizando o Sparki.
 
 1. <a href="#-desvia-obstaculo">Desvia obstáculo.</a>
 2. <a href="#-equilibrista">Equilibrista.</a>
 3. <a href="#-evita-queda">Evita queda.</a>
 3. <a href="#-fotofilico">Fotofílico.</a>
 3. <a href="#-fotofobico">Fotofóbico.</a>
-5. <a href="#-pegador-de-objetos">Pegador de objetos.</a>
-6. <a href="#-seguidor-de-linha">Seguidor de linha.</a>
-8. <a href="#-semaforo">Semáforo.</a>
+3. <a href="#-pegador-de-objetos">Pegador de objetos.</a>
+3. <a href="#-seguidor-de-linha">Seguidor de linha.</a>
+3. <a href="#-semaforo">Semáforo.</a>
 
 
 ***
 
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino">Desvia obstaculo</a></h3>
 
+O que faz este código?
+
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Equilibrista/Equilibrista.ino">Equilibrista</a></h3>
+
+O que faz este código?
 
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Nao_cair_demo/Nao_cair_demo.ino">Evita queda</a></h3>
 
+O que faz este código?
+
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Seguidor_de_Luz/Seguidor_de_Luz.ino">Fotofilico</a></h3>
-Robô que segue a luz. Demonstração de um comportamento puramente reativo. O valor de leitura do sensor de luz é associado diretamente com a velocidade das rodas. Quanto mais luminosidade mais ele gira para frente cada roda e acompanha com o ultrassom a direção da luz.
+
+Robô que segue a luz. Demonstração de um comportamento reativo. O valor de leitura do sensor de luz é associado diretamente com a velocidade das rodas. Quanto mais luminosidade mais ele gira para frente cada roda e acompanha com o ultrassom a direção da luz.
 
 <h3> <a href="#">Fotofobico</a></h3>
 
-Robô que foge da luz. Demonstração de um comportamento puramente reativo. O valor de leitura do sensor de luz é associado diretamente com a velocidade das rodas. Quanto mais luminosidade mais ele gira para trás cada roda e vira o ultrassom na direção contrária a da luz.
+Robô que foge da luz. Demonstração de um comportamento reativo. O valor de leitura do sensor de luz é associado diretamente com a velocidade das rodas. Quanto mais luminosidade mais ele gira para trás cada roda e vira o ultrassom na direção contrária a da luz.
 
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/object_retrieval/object_retrieval.ino">Pegador de objetos</a></h3>
 
+O que faz este código?
+
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/segue_linha_sparki/segue_linha_sparki.ino">Seguidor de linha</a></h3>
+
+O que faz este código?
 
 <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Semaforo/semaforo.ino">Semaforo</a></h3>
 
+O que faz este código?
 
 #### Referências
- - Códigos usados.
  - Videos.
  - Livros.
