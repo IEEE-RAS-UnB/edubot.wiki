@@ -1,4 +1,8 @@
-# Projetos
+# Quem somos
+
+O que fazemos? Qual o nosso objetivo?
+
+### Projetos
 Exemplos diversos feitos usando o Sparki.
 
 1. <a href="#-desvia-obstaculo">Desvia obstáculo.</a>
