@@ -2,7 +2,7 @@
 
 O que fazemos? Qual o nosso objetivo?
 
-### Projetos
+### Códigos (Edubot)
 Exemplos diversos feitos usando o Sparki.
 
 1. <a href="#-desvia-obstaculo">Desvia obstáculo.</a>
