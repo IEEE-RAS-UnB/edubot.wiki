@@ -1,4 +1,3 @@
-# Adminitrativo
 ## 1. Relatórios
 Há alguns relatórios que o Capítulo Estudantil RAS UnB precisa redigir:
 
