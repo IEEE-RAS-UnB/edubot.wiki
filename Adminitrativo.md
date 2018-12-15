@@ -1,16 +1,17 @@
-## 1. Relatórios
+## Relatórios
+---
+
 Há alguns relatórios que o Capítulo Estudantil RAS UnB precisa redigir:
 
 
-1. <a href="#11-relatório-anual-da-ieee"> Relatório Anual da IEEE </a>
-2. <a href="#12-relatório-anual-da-seção-cn"> Relatório Anual da Seção Centro-Norte </a>
-3. <a href="#13-relatórios-mensais"> Relatórios Mensais </a>
----
+1. <a href="#1-relatório-anual-da-ieee"> Relatório Anual da IEEE </a>
+2. <a href="#2-relatório-anual-da-seção-cn"> Relatório Anual da Seção Centro-Norte </a>
+3. <a href="#3-relatórios-mensais"> Relatórios Mensais </a>
 
-### 1.1 Relatório Anual da IEEE
+### 1. Relatório Anual da IEEE
 O que é? Para quê? Qual o prazo? Qual o formato?
 
-### 1.2 Relatório Anual da Seção CN
+### 2. Relatório Anual da Seção CN
 O que é? Para quê? Qual o prazo? Qual o formato?
 
   **Prazo** 31 de Janeiro do ano seguinte.
@@ -27,5 +28,5 @@ Resumo:
 - Gastos planejados;
 - Membros ativos.
 
-### 1.3 Relatórios Mensais
+### 3. Relatórios Mensais
 O que é? Para quê? Qual o prazo? Qual o formato?
