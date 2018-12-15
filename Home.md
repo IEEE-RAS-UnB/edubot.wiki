@@ -34,7 +34,7 @@ Robô que foge da luz. Demonstração de um comportamento puramente reativo. O v
 
 
 #### Referências
- - código usado..
- - Video..
- - Livros
+ - Códigos usados.
+ - Videos.
+ - Livros.
 
