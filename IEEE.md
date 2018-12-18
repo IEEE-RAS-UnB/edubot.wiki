@@ -6,12 +6,10 @@
 4. VTools
 
 ## O que é IEEE?
----
 
 IEEE é a maior e mais antiga organização de engenheiros do mundo. Sua sigla significa Instituto de Engenheiros Eletrônicos e Eletricistas. Para saber mais sobre a história da IEEE, siga o [link](https://www.ieee.org/about/ieee-history.html).
 
 ## Vantagens de ser membro pagante.
----
 
 Uma das vantagens de ser membro da IEEE são as ferramentas que ela oferece para gerenciar os capítulos. Além das revistas reconhecidas mundialmente e a possibilidade de publicar artigos levando o nome da IEEE, existem ferramentas como o [vTools](https://mga.ieee.org/resources-operations/volunteer-tools/samieee).
 
