@@ -4,6 +4,11 @@
 2. Quais as vantagens de ser um membro pagante?
 3. Como conseguir um site no IEEE para a RAS UnB?
 
+## O que é IEEE?
+---
+
+IEEE é a maior e mais antiga organização de engenheiros do mundo. Sua sigla significa Instituto de Engenheiros Eletrônicos e Eletricistas. Para saber mais sobre a história da IEEE, siga o [link](https://www.ieee.org/about/ieee-history.html).
+
 ## Vantagens de ser membro pagante.
 ---
 
