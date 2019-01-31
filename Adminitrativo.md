@@ -37,10 +37,10 @@ Resumo (incompleto):
 
 ### 3. Relatório Mensal do SIEX
 **Prazo**
-O SIEX aceita os relatórios de atividades até o dia 25. O acordo feito entre os alunos e a professora Mariana é que o relatório deve ser entregue até o dia 20 de cada mês.
+O [SIEX](https://sistemas.unb.br/siex/publico/oferta_extensao_listagem.xhtml) aceita os relatórios de atividades até o dia 25. O acordo feito entre os alunos e a professora Mariana é que o relatório deve ser entregue até o dia 20 de cada mês.
 
 **O que é?**
-O relatório necessário para que o SIEX mantenha o vínculo da Edubot com a UnB. Nele, devem constar as atividades do projeto relativas à extensão da UnB, como reuniões administrativas, aulas ministradas, redação de apostila ou revisão de *slides*. Os exemplos dados são da Edubot, mas valem para quaisquer outra extensão que a RAS possa vir a ter.
+O relatório necessário para que o SIEX mantenha o vínculo da Edubot com a UnB através da extensão. Nele, devem constar as atividades do projeto relativas à extensão da UnB, como reuniões administrativas, aulas ministradas, redação de apostila ou revisão de *slides*. Os exemplos dados são da Edubot, mas valem para quaisquer outra extensão que a RAS possa vir a ter.
 
 **Qual o formato?**
 O formato do relatório pode ser encontrado no Drive da Edubot, dentro de Administrativo/Relatórios/Relatório de Acompanhamento Mensal.
