@@ -61,6 +61,6 @@ Existem editais para os quais recorremos para tentar conseguir verba para os pro
 ### DEX
 
 ### RAS
-[Site oficial da RAS internacional](https://www.ieee-ras.org/)
+<a href="https://www.ieee-ras.org/" target="_blank"> Site oficial da RAS internacional</a>
 
 ### FAPI-DF
