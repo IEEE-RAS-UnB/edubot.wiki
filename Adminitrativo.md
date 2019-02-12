@@ -1,8 +1,8 @@
 ## Nesta seção:
 1. <a href="#relatórios"> Relatórios </a>
 2. <a href="#financeiro"> Financeiro </a>
+3. <a href="#congressos"> Congressos </a>
 
----
 ## Relatórios
 
 Há alguns relatórios que o Capítulo Estudantil RAS UnB precisa redigir:
@@ -45,7 +45,6 @@ O relatório necessário para que o SIEX mantenha o vínculo da Edubot com a UnB
 **Qual o formato?**
 O formato do relatório pode ser encontrado no Drive da Edubot, dentro de Administrativo/Relatórios/Relatório de Acompanhamento Mensal.
 
----
 ## Financeiro
 Existem editais para os quais recorremos para tentar conseguir verba para os projetos ou para o capítulo.
 
@@ -64,3 +63,8 @@ Existem editais para os quais recorremos para tentar conseguir verba para os pro
 <a href="https://www.ieee-ras.org/" target="_blank"> Site oficial da RAS internacional</a>
 
 ### FAPI-DF
+Loris lapsus
+
+## Congressos
+* Onde publicar artigos.
+* Onde encontrar as métricas de cada congresso.
