@@ -1,3 +1,17 @@
+## Nesta seção
+* O que é Edubot.
+* Como instalar a IDE do Sparki em Linux.
+* Códigos utilizados para referência (serão movidos para os repositórios)
+
+---
+### O que é EDUBOT?
+A Edubot é um projeto de ensino de robótica gratuito a escolas públicas do DF. Além de ser um projeto da IEEE RAS UnB, é também um projeto de extensão da UnB, SIEX.
+
+O [site](https://sites.google.com/prod/view/projetoedubot/home) da Edubot contém mais detalhes do projeto, como histórico, atuação e premiações.
+
+### Instalando o IDE do Sparki no Linux.
+http://arcbotics.com/lessons/install-sparkiduino-ardublock-linux/
+
 ### Códigos utilizados como referências para as aulas.
 Exemplos feitos utilizando o Sparki.
 
