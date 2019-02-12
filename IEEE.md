@@ -1,4 +1,4 @@
-## Nesta Seção:
+## Nesta seção:
 
 * <a href="#o-que-é-ieee"> O que é IEEE? </a>
 * <a href="#vantagens-de-ser-membro-pagante"> Quais as vantagens de ser um membro pagante? <a/>
