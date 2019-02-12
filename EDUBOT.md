@@ -1,4 +1,4 @@
-## Nesta seção
+## Nesta seção:
 * O que é Edubot.
 * Como instalar a IDE do Sparki em Linux.
 * Códigos utilizados para referência (serão movidos para os repositórios)
