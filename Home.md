@@ -2,7 +2,7 @@
 
 O que fazemos? Qual o nosso objetivo? Quais nossos projetos?
 
-Atualmente a RAS possui um único projeto: a Edubot, que leva aulas de robótica gratuitas para escolas públicas do DF.
+Atualmente a RAS possui um único projeto: a Edubot, que leva aulas de robótica gratuitas para escolas públicas  do DF.
 
 ---
 
