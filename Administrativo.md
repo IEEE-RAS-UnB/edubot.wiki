@@ -58,6 +58,7 @@ Existem editais para os quais recorremos para tentar conseguir verba para os pro
 ### FAP-DF
 
 ### DEX
+Alguns projetos de extensão da UnB tem direito a um bolsa extensionista, no qual, a professora orientadora seleciona a pessoa do projeto para ser contemplada. Todas as vezes, que conquistamos esse direito, sempre repassamos para conta do projeto para gastos internos do programa.
 
 ### RAS
 <a href="https://www.ieee-ras.org/" target="_blank"> Site oficial da RAS internacional</a>
