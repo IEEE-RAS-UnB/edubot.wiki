@@ -45,27 +45,6 @@ O relatório necessário para que o SIEX mantenha o vínculo da Edubot com a UnB
 **Qual o formato?**
 O formato do relatório pode ser encontrado no Drive da Edubot, dentro de Administrativo/Relatórios/Relatório de Acompanhamento Mensal.
 
-## Financeiro
-Existem editais para os quais recorremos para tentar conseguir verba para os projetos ou para o capítulo.
-
-**Editais**
-
-- FAP-DF
-- DEX
-- RAS
-- FAPI-DF
-
-### FAP-DF
-
-### DEX
-Alguns projetos de extensão da UnB tem direito a um bolsa extensionista, no qual, a professora orientadora seleciona a pessoa do projeto para ser contemplada. Todas as vezes, que conquistamos esse direito, sempre repassamos para conta do projeto para gastos internos do programa.
-
-### RAS
-<a href="https://www.ieee-ras.org/" target="_blank"> Site oficial da RAS internacional</a>
-
-### FAPI-DF
-Loris lapsus
-
 ## Congressos
 * Onde publicar artigos.
 * Onde encontrar as métricas de cada congresso.
