@@ -1,6 +1,52 @@
 ## Nesta seção:
+
+- <a href="#boas-praticas"> Boas Práticas </a>
 - <a href="#congressos"> Congressos </a>
 - <a href="#relatórios"> Relatórios </a>
+- <a href="#google-Drive"> Organização no Google Drive </a>
+
+## Boas Práticas
+
+* Todas as atividades devem ser documentadas e guardadas no Google Drive para futura referência.
+* Comunicação é essencial para manter o Capítulo, além de organizado e com todos os membros bem informados, um ambiente saudável onde se evita que quaisquer questões virem grandes problemas; seja no âmbito profissional ou aquela frase que saiu meio mal humorada.
+* **Dúvidas?** Pergunte, sempre! Se é dúvida, é importante. Você não está sozinho e todas as decisões afetam o grupo inteiro.
+
+## Google Drive
+
+*Nota: Atualmente existe apenas 1 (um) único Drive dividido entre o Capítulo RAS e o Projeto EDUBOT. Ainda não sabemos se iremos dividi-los, mas é bem provável que seja mantido apenas um único, mesmo que o Capítulo venha a ter outros projetos. Em todo caso, caso haja mudança, basta que esta seção seja alterada para manter a coerência.*
+
+A ideia do Drive é que seja o repositório de todas as informações relativas ao Capítulo RAS-UNB e que seja algo que possa ser revisitado sempre que preciso - e, acredite, é preciso com mais frequência do que parece. 
+
+A primeira pergunta a se fazer antes de se dar *upload* em qualquer documento no Drive é "Será que isso aqui é intuitivo pra quem for procurar por isso daqui a 1 ano?". Para evitar essa situação, que deixa todos tristes e desamparados, o Drive é dividido em categorias:
+
+* Administração
+* Financeiro
+* Materiais de aulas
+* Mídia
+* Referências de estudos
+* Eventos*
+
+### Administração
+Descrição sucinta.
+
+### Financeiro
+Notas fiscais, editais de pedido de recursos etc. Separado por anos.
+
+### Materiais de aulas
+Todo o material utilizado para ministrar as aulas e cursos da EDUBOT devem ser colocados aqui. Separado em categorias, e.g.:
+
+* Minicurso FGA
+* Aulas EDUBOT
+* Apostila EDUBOT
+
+### Mídia
+Descrição sucinta.
+
+### Referências de estudos
+Descrição sucinta.
+
+### Eventos*
+Descrição sucinta.
 
 ## Relatórios
 
@@ -19,7 +65,7 @@ O que é? Para quê? Qual o prazo? Qual o formato?
 31 de Janeiro do ano seguinte. Exemplo: o prazo para o relatório de 2018 é dia 31 de Janeiro de 2019.
 
 **O que é?**
-Neste relatório, devem ser reunidas todas as atividades, técnicas e administrativas, realizadas ao longo do ano vigente. Incluindo fotos, uma descrição sucinta da atividade, quantos membros estavam presentes e o quanto foi gasto em cada uma delas. Além disso, deve conter o planejamento para o ano seguinte, contendo o planejamento financeiro e as atividades que estão sendo planejedas para aquele ano. Também deve haver uma descrição curta - um parágrafo de 10 linhas aproximadamente - relatando os membros ativos, quantos são membros pagantes da IEEE e quantos são apenas voluntários do Capítulo Estudantil.
+Neste relatório, devem ser reunidas todas as atividades, técnicas e administrativas, realizadas ao longo do ano vigente. Incluindo fotos, uma descrição sucinta da atividade, quantos membros estavam presentes e o quanto foi gasto em cada uma delas. Além disso, deve conter o planejamento para o ano seguinte, contendo o planejamento financeiro e as atividades que estão sendo planejadas para aquele ano. Também deve haver uma descrição curta - um parágrafo de 10 linhas aproximadamente - relatando os membros ativos, classificando entre *membros pagantes da IEEE* e *voluntários do Capítulo Estudantil*.
 
 **Qual o formato?**
 O modelo do relatório pode ser encontrado na seção Administração/Relatórios/ no Drive da Edubot.
