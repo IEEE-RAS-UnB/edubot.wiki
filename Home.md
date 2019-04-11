@@ -1,6 +1,6 @@
-# RAS: Quem Somos
+# RAS: Quem somos
 
-O que fazemos? Qual o nosso objetivo? Quais nossos projetos?
+O que fazemos? Qual o nosso objetivo? 
 
 Atualmente a RAS possui um único projeto: a Edubot, que leva aulas de robótica gratuitas para escolas públicas  do DF.
 
