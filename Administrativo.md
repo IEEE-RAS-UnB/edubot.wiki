@@ -1,17 +1,13 @@
 ## Nesta seção:
 
+Em ordem alfabética:
+
 - <a href="#boas-praticas"> Boas Práticas </a>
 - <a href="#congressos"> Congressos </a>
 - <a href="#relatórios"> Relatórios </a>
 - <a href="#google-Drive"> Organização no Google Drive </a>
 
-## Boas Práticas
-
-* Todas as atividades devem ser documentadas e guardadas no Google Drive para futura referência.
-* Comunicação é essencial para manter o Capítulo, além de organizado e com todos os membros bem informados, um ambiente saudável onde se evita que quaisquer questões virem grandes problemas; seja no âmbito profissional ou aquela frase que saiu meio mal humorada.
-* **Dúvidas?** Pergunte, sempre! Se é dúvida, é importante. Você não está sozinho e todas as decisões afetam o grupo inteiro.
-
-## Google Drive
+# Google Drive
 
 *Nota: Atualmente existe apenas 1 (um) único Drive dividido entre o Capítulo RAS e o Projeto EDUBOT. Ainda não sabemos se iremos dividi-los, mas é bem provável que seja mantido apenas um único, mesmo que o Capítulo venha a ter outros projetos. Em todo caso, caso haja mudança, basta que esta seção seja alterada para manter a coerência.*
 
@@ -27,10 +23,10 @@ A primeira pergunta a se fazer antes de se dar *upload* em qualquer documento no
 * Eventos*
 
 ### Administração
-Descrição sucinta.
+Atas, pautas, relatórios, processos seletivos, documentos de escolas, acordos, lista de membros, *feedbacks* de aulas, listas de chamadas. Todas as informações relacionadas a estes tópicos devem ser colocadas aqui.
 
 ### Financeiro
-Notas fiscais, editais de pedido de recursos etc. Separado por anos.
+Notas fiscais, editais de pedido de recursos etc. Separado em anos.
 
 ### Materiais de aulas
 Todo o material utilizado para ministrar as aulas e cursos da EDUBOT devem ser colocados aqui. Separado em categorias, e.g.:
@@ -40,15 +36,15 @@ Todo o material utilizado para ministrar as aulas e cursos da EDUBOT devem ser c
 * Apostila EDUBOT
 
 ### Mídia
-Descrição sucinta.
+Todo material utilizado em divulgação do Capítulo, marcas visuais, link para os *sites* do Capítulo, redes sociais etc. 
 
 ### Referências de estudos
-Descrição sucinta.
+Material de apoio para qualificar os membros da EDUBOT.
 
 ### Eventos*
-Descrição sucinta.
+Ainda não foi definido se esta pasta faz sentido de existir. Congressos?
 
-## Relatórios
+# Relatórios
 
 Há alguns relatórios que o Capítulo Estudantil RAS UnB precisa redigir:
 
@@ -90,6 +86,6 @@ O relatório necessário para que o SIEX mantenha o vínculo da Edubot com a UnB
 **Qual o formato?**
 O formato do relatório pode ser encontrado no Drive da Edubot, dentro de Administrativo/Relatórios/Relatório de Acompanhamento Mensal.
 
-## Congressos
+# Congressos
 * Onde publicar artigos.
 * Onde encontrar as métricas de cada congresso.
