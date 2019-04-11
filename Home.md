@@ -4,10 +4,8 @@ O que fazemos? Qual o nosso objetivo? Quais nossos projetos?
 
 Atualmente a RAS possui um único projeto: a Edubot, que leva aulas de robótica gratuitas para escolas públicas  do DF.
 
----
+## Boas Práticas
 
-## Edubot
-
-A Edubot é um projeto do Capítulo Estudantil RAS UnB que leva aulas de robótica gratuitas para alunos do Ensino Médio de escolas públicas. Existem dois centros de atuação o Plano Piloto e o GAMA. O projeto utiliza o Kit Sparki, da empresa Arcbotics.
-
-**Incluir um link para a parte do site da RAS que contenha todo nosso histórico: membros atuais, membros passados, fotos de eventos, escolas, premiações, artigos publicados.**
+* Todas as atividades devem ser documentadas e guardadas no Google Drive para futura referência.
+* Comunicação é essencial para manter o Capítulo, além de organizado e com todos os membros bem informados, um ambiente saudável onde se evita que quaisquer questões virem grandes problemas; seja no âmbito profissional ou aquela frase que saiu meio mal humorada.
+* **Dúvidas?** Pergunte, sempre! Se é dúvida, é importante. Você não está sozinho e todas as decisões afetam o grupo inteiro.
