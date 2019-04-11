@@ -2,7 +2,6 @@
 
 Em ordem alfabética:
 
-- <a href="#boas-praticas"> Boas Práticas </a>
 - <a href="#congressos"> Congressos </a>
 - <a href="#relatórios"> Relatórios </a>
 - <a href="#google-Drive"> Organização no Google Drive </a>
