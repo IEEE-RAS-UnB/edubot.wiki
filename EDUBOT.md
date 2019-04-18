@@ -18,7 +18,7 @@ http://arcbotics.com/lessons/install-sparkiduino-ardublock-linux/
 ## Códigos utilizados como referências para as aulas.
 Exemplos feitos utilizando o Sparki.
 
-0. <a href="#-código-demonstração-1">Demonstração.</a># 
+0. <a href="#-código-demonstração-1">Demonstração.</a>
 1. <a href="#-desvia-obstaculo">Desvia obstáculo.</a>
 2. <a href="#-equilibrista">Equilibrista.</a>
 3. <a href="#-evita-queda">Evita queda.</a>
