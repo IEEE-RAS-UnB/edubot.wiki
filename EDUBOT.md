@@ -11,6 +11,8 @@ O [site](https://sites.google.com/prod/view/projetoedubot/home) da Edubot conté
 
 ---
 ## Instalando o IDE do Sparki no Linux.
+
+Neste link é possível encontrar o passo-a-passo para instalar a biblioteca do *Arcbotics Sparki* e também a plataforma de programação em blocos.
 http://arcbotics.com/lessons/install-sparkiduino-ardublock-linux/
 
 ## Códigos utilizados como referências para as aulas.
