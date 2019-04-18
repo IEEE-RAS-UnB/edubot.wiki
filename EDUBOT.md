@@ -18,6 +18,7 @@ http://arcbotics.com/lessons/install-sparkiduino-ardublock-linux/
 ## Códigos utilizados como referências para as aulas.
 Exemplos feitos utilizando o Sparki.
 
+0. <a href="#-código-demonstração-1">Demonstração.</a># 
 1. <a href="#-desvia-obstaculo">Desvia obstáculo.</a>
 2. <a href="#-equilibrista">Equilibrista.</a>
 3. <a href="#-evita-queda">Evita queda.</a>
@@ -26,6 +27,10 @@ Exemplos feitos utilizando o Sparki.
 3. <a href="#-pegador-de-objetos">Pegador de objetos.</a>
 3. <a href="#-seguidor-de-linha">Seguidor de linha.</a>
 3. <a href="#-semaforo">Semáforo.</a>
+
+## <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Edubot_Demo/Edubot_Demo.ino">Código Demonstração</a></h3>
+
+Este código é um compilado de várias atividades que o Sparki é capaz de realizar, como receber comandos de um controle remoto, utilizar as garras, realizar beeps e acender LEDs.
 
 ## <h3> <a href="https://github.com/IEEE-RAS-UnB/edubot/blob/master/Projetos/Desvia_obstaculos/Desvia_obstaculos.ino">Desvia obstaculo</a></h3>
 
