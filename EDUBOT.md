@@ -10,6 +10,17 @@ A Edubot é um projeto de ensino de robótica gratuito a escolas públicas do DF
 O [site](https://sites.google.com/prod/view/projetoedubot/home) da Edubot contém mais detalhes do projeto, como histórico, atuação e premiações.
 
 ---
+
+# Professores
+
+## Como dar uma boa aula?
+
+- Links para referências utilizadas para criação de aulas;
+- Como ter didática?
+- Link aulas Arcbotics;
+- HUNTER, John. O jogo da paz mundial;
+
+
 ## Instalando o IDE do Sparki no Linux.
 
 Neste link é possível encontrar o passo-a-passo para instalar a biblioteca do *Arcbotics Sparki* e também a plataforma de programação em blocos.
