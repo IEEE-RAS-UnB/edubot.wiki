@@ -19,6 +19,7 @@ O [site](https://sites.google.com/prod/view/projetoedubot/home) da Edubot conté
 - Como ter didática?
 - Link aulas Arcbotics;
 - HUNTER, John. O jogo da paz mundial;
+- Jogo da torre de copos;
 
 
 ## Instalando o IDE do Sparki no Linux.
