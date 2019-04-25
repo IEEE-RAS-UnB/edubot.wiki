@@ -86,5 +86,6 @@ O relatório necessário para que o SIEX mantenha o vínculo da Edubot com a UnB
 O formato do relatório pode ser encontrado no Drive da Edubot, dentro de Administrativo/Relatórios/Relatório de Acompanhamento Mensal.
 
 # Congressos
-* Onde publicar artigos.
+* Onde publicar artigos: 
+    * [Workshop on Education on Robotics](http://www.natalnet.br/wre2019/)
 * Onde encontrar as métricas de cada congresso.
