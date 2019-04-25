@@ -87,5 +87,5 @@ O formato do relatório pode ser encontrado no Drive da Edubot, dentro de Admini
 
 # Congressos
 * Onde publicar artigos: 
-    * [Workshop on Education on Robotics](http://www.natalnet.br/wre2019/)
+    * [Workshop on Education on Robotics-2019](http://www.natalnet.br/wre2019/)
 * Onde encontrar as métricas de cada congresso.
