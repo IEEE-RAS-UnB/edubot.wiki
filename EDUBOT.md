@@ -1,10 +1,10 @@
-## Nesta seção:
+### Nesta seção
 
 - <a href="#o-que-é-edubot"> O que é Edubot? </a>
 - <a href="#instalando-o-ide-do-sparki-no-linux"> Como instalar o Sparki no Linux? </a>
 - <a href="#códigos-utilizados-como-referências-para-as-aulas"> Códigos de referência </a>
 
-## O que é EDUBOT?
+# O que é EDUBOT?
 A Edubot é um projeto de ensino de robótica gratuito a escolas públicas do DF. Além de ser um projeto da IEEE RAS UnB, é também um projeto de extensão da UnB, SIEX.
 
 O [site](https://sites.google.com/view/projetoedubot/home) da Edubot contém mais detalhes do projeto, como histórico, atuação e premiações.
