@@ -21,6 +21,50 @@ O [site da Edubot](https://sites.google.com/view/edubotunb/home) da Edubot cont�
 - HUNTER, John. O jogo da paz mundial;
 - Jogo da torre de copos;
 
+## Atividades
+
+Objetivo: motivar os alunos a quererem ir para as aulas e tornar o conteúdo mais interativo. Criar um sentimento de grupo na sala. Criar um ambiente seguro para que o erro seja algo normal e não seja visto como uma fraqueza, mas como um passo adiante para se aprender algo novo. Que as tentativas sejam valorizadas mais do que os resultados em si.
+
+### Coding Dojo
+
+Cooperação em grupo da sala inteira para resolver um problema em comum. É possível realizar uma tarefa complexa e divertida com poucos recursos: 1 computador, 1 Sparki, várias ideias distintas para resolver um mesmo problema.
+
+### Mini-competições
+
+Trabalho em equipe com recursos limitados. Aprender subdivisão de tarefas e sentimento de pertencimento.
+
+#### 1. Torre de copos
+
+Atividade simples e bastante visual. 
+
+Objetivo: treinar o uso de fluxogramas, compreensão de ações simples executadas em sequência. Diversão. Subdivisão de tarefas.
+
+### Movimentação
+
+#### 1. Andar
+
+- Dar voltas em objetos utilizando medidas.
+- Tem como acelerar o Sparki?
+
+#### 2. Ultrassom (variáveis)
+
+*Assuntos relacionados*: Biologia (ecolocalização, comunicação entre golfinhos); Física (ondas, velocidade média); Sensores (hardware).
+
+- Medir a distância do Sparki a algum objeto.
+- Dar voltas em objetos sem saber suas dimensões
+
+### Display LCD
+
+#### 1. Cálculo da circunferência da Terra.
+
+*Por que é relevante?* Porque mostra uma aplicação de Geometria extremamente simples resolvendo, com uma boa aproximação, um problema complexo. Além de reforçar os conhecimentos básicos de Regra de Três Simples, Teorema de Tales de Mileto e Trigonometria (circunferência).
+
+*Descrição*
+Experimento de Eratóstenes. Utilizando a sombra de duas varetas e sabendo a distância entre uma cidade e outra, ele pôde estimar a circunferência da Terra. 
+
+*Como implementar um protótipo desse experimento?*
+
+
 
 ## Instalando o IDE do Sparki no Linux.
 
