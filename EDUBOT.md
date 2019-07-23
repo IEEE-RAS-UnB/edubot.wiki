@@ -48,10 +48,15 @@ Objetivo: treinar o uso de fluxogramas, compreensão de ações simples executad
 
 #### 2. Ultrassom (variáveis)
 
+*Descrição* Incluir descrição da atividade.
+
 *Assuntos relacionados*: Biologia (ecolocalização, comunicação entre golfinhos); Física (ondas, velocidade média); Sensores (hardware).
+
+Atividades correlatas:
 
 - Medir a distância do Sparki a algum objeto.
 - Dar voltas em objetos sem saber suas dimensões
+- Acender um LED caso haja um objeto à frente.
 
 ### Display LCD
 
