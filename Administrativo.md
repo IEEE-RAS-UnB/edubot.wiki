@@ -27,6 +27,11 @@ Atas, pautas, relatórios, processos seletivos, documentos de escolas, acordos, 
 ### Financeiro
 Notas fiscais, editais de pedido de recursos etc. Separado em anos.
 
+Para realização de reembolso é necessário colocar o nome e o CNPJ da seção:
+
+Nome: Seção Brasília do Instituto dos Engenheiros Eletricista e Eletrônicos.
+CNPJ: 05125563/000120 
+
 ### Materiais de aulas
 Todo o material utilizado para ministrar as aulas e cursos da EDUBOT devem ser colocados aqui. Separado em categorias, e.g.:
 
