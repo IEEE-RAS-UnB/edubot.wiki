@@ -2,9 +2,56 @@
 
 Em ordem alfabética:
 
-- <a href="#congressos"> Congressos </a>
-- <a href="#relatórios"> Relatórios </a>
+- <a href="#administração-da-ras"> Administração da RAS </a>
 - <a href="#google-Drive"> Organização no Google Drive </a>
+- <a href="#relatórios"> Relatórios </a>
+- <a href="#congressos"> Congressos </a>
+
+# Administração da RAS
+
+O [Capítulo Estudantil IEEE RAS-UnB](http://sites.ieee.org/sb-unb/capitulos-estudantis/ras_unb/) pertence ao [Ramo Estudantil IEEE UnB](http://sites.ieee.org/sb-unb/), que por sua vez pertence à [Seção Centro-Norte](http://www.ieee.org.br/centro-norte-brasil/a-secao/), da Região 9, América Latina.
+
+Atualmente, a RAS-UnB possui dois projetos contínuos: a Edubot e a UnBeatables. Além disto, o Capítulo tenta promover eventos relacionados à robótica, como palestras e minicursos.
+
+## Cargos
+
+É papel de **todos** os membros da RAS-UnB a promoção e o incentivo à filiação de pessoas à [Sociedade IEEE RA](https://www.ieee-ras.org).
+
+### Presidente Institucional
+
+O p. institucional tem o papel de realizar a comunicação e manter relações amistosas entre o Capítulo e o Ramo Estudantil. Com relação aos projetos: a) Edubot, deve realizar comunicação com as escolas e os professores-âncora de cada escola. b) UnBeatables, manter o relacionamento entre a RAS-UnB e o Projeto. 
+
+Organizar eventos internos e externos em parceria ou não com o Ramo Estudantil, delegando tarefas para os membros da RAS-UnB para que sejam possíveis suas realizações.
+
+### Presidente Organizacional
+
+Realizar a gestão de pessoas, tendo conhecimento dos membros ativos nos projetos, delegando tarefas e acompanhando suas conclusões. Além disto, o p. organizacional deve ser mantido informado a respeito das atividades que ocorrem dentro do Capítulo, como aulas ministradas pelo Projeto Edubot e cursos e treinamentos do Projeto UnBeatables. 
+
+Esta comunicação deve ser feita de maneira informal (conversas com os gerentes de projeto) **e** de maneira formal (relatórios mensais de atividades redigidos pelos gerentes).
+
+Ao final de cada mês, o presidente organizacional deve redigir um [Relatório Mensal de Atividades da RAS](link para a seção na Wiki). 
+
+Ao final de cada ano, é necessária a apresentação de um relatório para o Ramo Estudantil IEEE UnB. Este é o relatório final de atividades(link para a seção Wiki). Este relatório é extremamente importante, pois é através dele que o IEEE verifica a realização das atividades do Capítulo. 
+
+**Sem ele, é como se não houvesse sido realizada nenhuma atividade e, portanto, o IEEE poderá contar o auxílio oferecido, e.g., *site* e verbas.**
+
+### Tesoureiro
+
+Ter controle das finanças do Capítulo, manter a comunicação com o tesoureiro da Seção Centro-Norte para: a) executar os processos de compras; b) realizar os pedidos de reembolso; c) Reunir dados e notas fiscais para prestar contas para o IEEE. Esta prestação de contas é realizada através do Relatório Anual do IEEE (link para a Sçaõ Wiki).
+
+Além disto, é papel do Tesoureiro gerir os recursos do Capítulo e dos projetos nele inseridos. Gerir recursos arrecadados pelo Capítulo com a realização de eventos.
+
+
+### Secretários
+
+
+### Gerente Edubot
+
+
+
+### Gerente UnBeatables (capitã/capitão)
+
+
 
 # Google Drive
 
