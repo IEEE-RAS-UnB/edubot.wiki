@@ -4,9 +4,9 @@ Tudo sobre editais com que é possível conseguir verba para a RAS ou para os pr
 
 **Editais**
 
+- <a href="#fap-df"> FAP-DF </a>
 - <a href="#dex"> DEX </a>
 - <a href="#ieee-ras"> IEEE-RAS </a>
-- <a href="#fap-df"> FAP-DF </a>
 - <a href="#fapi-df"> FAPI-DF </a>
 
 ---
