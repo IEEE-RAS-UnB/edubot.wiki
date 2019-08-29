@@ -15,7 +15,7 @@ Atualmente, a RAS-UnB possui dois projetos contínuos: a Edubot e a UnBeatables.
 
 ## Cargos
 
-É papel de **todos** os membros da RAS-UnB a promoção e o incentivo à filiação de pessoas à [Sociedade IEEE RA](https://www.ieee-ras.org).
+É papel de **todos** os membros da RAS-UnB a promoção e o incentivo à filiação de pessoas à [Sociedade IEEE RA](https://www.ieee-ras.org). Assim como a participação na administração do Capítulo, participando de reuniões para discussão e organização do Capítulo.
 
 ### Presidente Institucional
 
@@ -41,6 +41,7 @@ Ter controle das finanças do Capítulo, manter a comunicação com o tesoureiro
 
 Além disto, é papel do Tesoureiro gerir os recursos do Capítulo e dos projetos nele inseridos. Gerir recursos arrecadados pelo Capítulo com a realização de eventos.
 
+Solicitar recursos (*Grants*) ao IEEE nas janelas semestrais. Além de alimentar a Seção Financeira da Wiki (LINK) para que todas as informações necessárias sejam reunidas.
 
 ### Secretários
 
