@@ -1,8 +1,8 @@
 # RAS: Quem somos
 
-O que fazemos? Qual o nosso objetivo? 
+O [Capítulo Estudantil IEEE RAS-UnB](http://sites.ieee.org/sb-unb/capitulos-estudantis/ras_unb/) pertence ao [Ramo Estudantil IEEE UnB](http://sites.ieee.org/sb-unb/), que por sua vez pertence à [Seção Centro-Norte](http://www.ieee.org.br/centro-norte-brasil/a-secao/), da Região 9, América Latina.
 
-Atualmente a RAS possui um único projeto: a Edubot, que leva aulas de robótica gratuitas para escolas públicas  do DF.
+Atualmente, a RAS-UnB possui dois projetos contínuos: a Edubot e a UnBeatables. Além disto, o Capítulo tenta promover eventos relacionados à robótica, como palestras e minicursos.
 
 ## Boas Práticas
 
