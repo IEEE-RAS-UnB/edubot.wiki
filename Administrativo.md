@@ -49,16 +49,16 @@ O Capítulo trabalha com dois secretários que têm a função de "Trainees de P
 
 ### Gerente Edubot
 
-Realizar os relatórios do SIEX (Sistema Interno de Extensão) e ter o controle das aulas ministradas e seus Feedbacks para ser repassado ao Professor Orientadora (Prof. Mariana Bernardes) e para o presidente organizacional.
+Ter o controle das aulas ministradas e seus Feedbacks para que assim possa realizar os relatórios do SIEX (Sistema Interno de Extensão) e ser repassado ao Professor(a) Orientador(a) (Prof. Mariana Bernardes) e para o presidente organizacional construir os relatórios mensais.
 
 O controle dos Sparkis sempre atualizado do os que funcionam e da aqueles que precisam de reparos.
 
-Caso ocorra qualquer problema em relação as escolas relatadas pelos feedbacks, reparssar para o presidente institucional a tomar as devidas providências.
+Caso ocorra qualquer problema em relação as escolas relatadas pelos feedbacks, repassar para o presidente institucional a tomar as devidas providências.
 
 
 ### Gerente UnBeatables (capitã/capitão)
 
-
+Ter o conhecimento das atividades realizadas pela 
 
 # Google Drive
 
