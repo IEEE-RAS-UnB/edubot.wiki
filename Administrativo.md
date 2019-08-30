@@ -58,7 +58,7 @@ Caso ocorra qualquer problema em relação as escolas relatadas pelos feedbacks,
 
 ### Gerente UnBeatables (capitã/capitão)
 
-Ter o conhecimento das atividades realizadas pela 
+Ter o conhecimento das atividades realizadas pela equipe, tanto em desenvolvimento de treinamento, competições, reuniões de trabalho e atividades de extensões, para assim, poder realizar a construções do relatório mensal do SIEX (Sistema Interno de Extensão) para poder repassar para a professora orientadora (Professora Mariana Bernardes) e repassar também para o presidente organizacional.
 
 # Google Drive
 
