@@ -45,7 +45,7 @@ Solicitar recursos (*Grants*) ao IEEE nas janelas semestrais. Além de alimentar
 
 ### Secretários
 
-
+O Capítulo trabalha com dois secretários que têm a função de "Trainees de Presidentes", sendo as duas pessoas mais prováveis de assumir as presidências numa próxima gestão. Seus papéis são de acompanhar o que ambos os presidentes fazem e servir de braços-direitos, aprendendo as nuances dos trabalhos de presidentes e auxiliando com tarefas sob demanda. 
 
 ### Gerente Edubot
 
