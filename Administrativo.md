@@ -136,7 +136,8 @@ Resumo (incompleto):
 **Como alterar os cargos no Sistema VTools para adicionar no relatório anual:**
 - Primeiramente, com já realizada conta no Site do IEEE e devidamente paga a Membresia, deve-se entre no site do VTools que é [este](https://officers.vtools.ieee.org/);
 - Após isso, em Maneger Officers entrará na conta do IEEE;
-- Depois ele pedirá para selecionar a Unidade Organizacional, então escolha este código: **SBC12381A - Universidade de Brasilia, RA24**; 
+- Depois ele pedirá para selecionar a Unidade Organizacional, então escolha este código: **SBC12381A - Universidade de Brasilia, RA24** que será exatamente o capítulo do IEEE RAS-UnB e clique em **Select Organization Unit**;
+- Logo, adicionará os novos membros para cada cargo e e removerá os antigos.
 
 *Contatos da Seção CN: Em caso de dúvidas quanto à Seção CN, [clique aqui](http://www.ieee.org.br/centro-norte-brasil/a-secao/)*.
 
