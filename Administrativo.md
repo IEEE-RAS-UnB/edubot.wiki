@@ -133,6 +133,11 @@ Resumo (incompleto):
 - Gastos planejados;
 - Membros ativos.
 
+**Como alterar os cargos no Sistema VTools para adicionar no relatório anual:
+- Primeiramente, com já realizada conta no Site do IEEE e devidamente paga a Membresia, deve-se entre no site do VTools que é [este](https://officers.vtools.ieee.org/);
+- Após isso, em Maneger Officers entrará na conta do IEEE;
+- Depois ele pedirá para selecionar a Unidade Organizacional, então escolha este código: *SBC12381A - Universidade de Brasilia, RA24*; 
+
 *Contatos da Seção CN: Em caso de dúvidas quanto à Seção CN, [clique aqui](http://www.ieee.org.br/centro-norte-brasil/a-secao/)*.
 
 ### 3. Relatório Mensal do SIEX
