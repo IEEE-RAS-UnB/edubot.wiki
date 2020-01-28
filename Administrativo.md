@@ -137,7 +137,12 @@ Resumo (incompleto):
 - Primeiramente, com já realizada conta no Site do IEEE e devidamente paga a Membresia, deve-se entre no site do VTools que é [este](https://officers.vtools.ieee.org/);
 - Após isso, em Maneger Officers entrará na conta do IEEE;
 - Depois ele pedirá para selecionar a Unidade Organizacional, então escolha este código: **SBC12381A - Universidade de Brasilia, RA24** que será exatamente o capítulo do IEEE RAS-UnB e clique em **Select Organization Unit**;
-- Logo, adicionará os novos membros para cada cargo e e removerá os antigos.
+- Você precisará selecionar na bolinha o cargo que deseja alterar, logo após, clicar em Add Officer. Tenha em mãos o member number da pessoa que você deseja adicionar. (Este numero pode ser encontrado no perfil do IEEE da pessoa).
+- É preciso terminar a gestão dos membros antigos em " End Term".
+- O pedido entrará em revisão para modificar os membros, então não deixe para modificar em cima da hora.
+
+Observações: 
+O membro IEEE só conseguirá ser adicionado ao cargo caso tenha pago a membresia do Capitulo.
 
 *Contatos da Seção CN: Em caso de dúvidas quanto à Seção CN, [clique aqui](http://www.ieee.org.br/centro-norte-brasil/a-secao/)*.
 
